@@ -1,0 +1,6 @@
+{
+  "name": "Bucket Storage",
+  "description": "Aplikasi pengelolaan dokumen akademik institusi pendidikan terhubung langsung ke Supabase Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
