@@ -17,14 +17,26 @@ export const DEFAULT_SUPABASE_PUBLISHABLE_KEY =
 const STORAGE_CONFIG_KEY = 'bucket_storage_supabase_config_v1';
 
 /** Ekstensi dokumen akademik yang diizinkan saat unggah file */
-export const ALLOWED_EXTENSIONS = ['.pdf', '.docx', '.xlsx', '.jpg', '.jpeg'] as const;
+export const ALLOWED_EXTENSIONS = [
+  '.pdf',
+  '.docx',
+  '.doc',
+  '.xlsx',
+  '.xls',
+  '.csv',
+  '.jpg',
+  '.jpeg',
+] as const;
 
 export const ALLOWED_MIME_TYPES: Record<string, string> = {
   '.pdf': 'application/pdf',
   '.docx':
     'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  '.doc': 'application/msword',
   '.xlsx':
     'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  '.xls': 'application/vnd.ms-excel',
+  '.csv': 'text/csv',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
 };
@@ -132,7 +144,10 @@ export function detectDocumentType(fileName: string): SupportedDocType {
   const ext = getFileExtension(fileName);
   if (ext === '.pdf') return 'PDF';
   if (ext === '.docx') return 'DOCX';
+  if (ext === '.doc') return 'DOC';
   if (ext === '.xlsx') return 'XLSX';
+  if (ext === '.xls') return 'XLS';
+  if (ext === '.csv') return 'CSV';
   if (ext === '.jpg' || ext === '.jpeg') return 'JPG';
   return 'LAINNYA';
 }

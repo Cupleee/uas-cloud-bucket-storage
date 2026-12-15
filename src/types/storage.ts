@@ -12,7 +12,15 @@ export interface BucketSummary {
   totalBytes: number;
 }
 
-export type SupportedDocType = 'PDF' | 'DOCX' | 'XLSX' | 'JPG' | 'LAINNYA';
+export type SupportedDocType =
+  | 'PDF'
+  | 'DOCX'
+  | 'DOC'
+  | 'XLSX'
+  | 'XLS'
+  | 'CSV'
+  | 'JPG'
+  | 'LAINNYA';
 
 export interface StorageEntry {
   name: string;

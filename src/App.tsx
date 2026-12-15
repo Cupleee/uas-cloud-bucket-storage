@@ -741,7 +741,7 @@ export default function App() {
                   ref={fileInputRef}
                   type="file"
                   multiple
-                  accept=".pdf,.docx,.xlsx,.jpg,.jpeg,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,image/jpeg"
+                  accept=".pdf,.docx,.doc,.xlsx,.xls,.csv,.jpg,.jpeg,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv,image/jpeg"
                   onChange={handleFileInputChange}
                   className="hidden"
                 />

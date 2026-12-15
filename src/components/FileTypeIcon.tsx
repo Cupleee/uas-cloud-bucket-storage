@@ -29,12 +29,15 @@ export function FileTypeIcon({ isFolder, fileType }: FileTypeIconProps) {
         </div>
       );
     case 'DOCX':
+    case 'DOC':
       return (
         <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-blue-50 text-blue-600 border border-blue-200/70">
           <FileText className="h-4 w-4" aria-hidden="true" />
         </div>
       );
     case 'XLSX':
+    case 'XLS':
+    case 'CSV':
       return (
         <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-emerald-50 text-emerald-600 border border-emerald-200/70">
           <FileSpreadsheet className="h-4 w-4" aria-hidden="true" />
